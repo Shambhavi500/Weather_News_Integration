@@ -20,7 +20,11 @@ Weather_News_Integration/
 
 ## Setup Instructions
 
-1.  **Clone the repository**.
+1.  **Clone the repository**:
+    ```powershell
+    git clone https://github.com/Shambhavi500/Weather_News_Integration.git
+    cd Weather_News_Integration
+    ```
 2.  **Create a virtual environment**:
     ```powershell
     python -m venv venv
@@ -34,6 +38,7 @@ Weather_News_Integration/
     - Copy `.env.example` to `.env`.
     - Add your `WEATHER_API_KEY` and `GNEWS_API_KEY`.
     - Ensure `OLLAMA_HOST` is set correctly (default: `http://127.0.0.1:11434`).
+    - Set `OLLAMA_MODEL` to the model you pulled (e.g. `llama3.2:1b`).
 5.  **Run Ollama**:
     - Ensure Ollama is running and you have pulled the model:
       ```powershell
