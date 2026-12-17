@@ -5,16 +5,14 @@ A professional agricultural risk advisor that provides personalized advisory for
 ## Project Structure
 
 ```text
-TechFiesta's API/
+Weather_News_Integration/
 ├── src/
 │   ├── agri_pro/           # Core logic package
 │   │   ├── agent.py        # AgriAgent implementation
 │   │   ├── clients.py      # API Clients (Weather, News)
 │   │   └── utils.py        # Utility functions
 │   └── app.py              # Streamlit Web Interface
-├── tests/                  # Verification and test scripts
-│   └── verify_refinement.py # Test data processing
-├── .env                    # Local environment variables
+├── .env                    # Local environment variables (not committed)
 ├── .env.example            # Template for env variables
 ├── requirements.txt        # Project dependencies
 └── README.md               # Project documentation
@@ -47,11 +45,6 @@ TechFiesta's API/
 ### Run the Web Interface
 ```powershell
 python -m streamlit run src/app.py
-```
-
-### Run Verification Tests
-```powershell
-python tests/verify_refinement.py
 ```
 
 ## Features
